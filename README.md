@@ -89,5 +89,5 @@ Drivers can customize their telemetry layouts, switch between high-contrast dark
 ---
 
 <p align="center">
-  Designed & Engineered by Zen. Built for Sim Racers.
+  Designed & Engineered by zenn.  Built for Sim Racers.
 </p>
